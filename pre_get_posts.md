@@ -9,7 +9,7 @@ add_action( 'pre_get_posts', 'custom_jetpack_portfolio_archive' );
 function custom_jetpack_portfolio_archive( $query ) {
 	if ( !$query->is_main_query() || is_admin() ) return;
 	if ( $query->is_post_type_archive( 'jetpack-portfolio' ) ) {
-		$query->set( 'orderby', 'menu_order', 'title' );
+		$query->set( 'orderby', 'menu_order, title' );
 		$query->set( 'order', 'ASC' );
 	}
 }
@@ -24,7 +24,7 @@ add_action( 'pre_get_posts', 'custom_jetpack_post_type_reorder' );
 function custom_jetpack_post_type_reorder( $query ) {
 	if ( is_admin() || $query->is_main_query() ) return;
 	if ( 'jetpack-portfolio' == $query->get( 'post_type' ) ) {
-		$query->set( 'orderby', 'menu_order', 'title' );
+		$query->set( 'orderby', 'menu_order, title' );
 		$query->set( 'order', 'ASC' );
 	}
 }
@@ -39,7 +39,7 @@ add_action( 'pre_get_posts', 'custom_jetpack_post_type_reorder' );
 function custom_jetpack_post_type_reorder( $query ) {
 	if ( is_admin() ) return;
 	if ( 'jetpack-portfolio' == $query->get( 'post_type' ) ) {
-		$query->set( 'orderby', 'menu_order', 'title' );
+		$query->set( 'orderby', 'menu_order, title' );
 		$query->set( 'order', 'ASC' );
 	}
 }
