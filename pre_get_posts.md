@@ -29,3 +29,18 @@ function custom_jetpack_post_type_reorder( $query ) {
 	}
 }
 ```
+
+## Jetpack Portfolio Module - Sorting All Queries
+
+The following will sort all queries using the jetpack-portfolio post type.
+
+```php
+add_action( 'pre_get_posts', 'custom_jetpack_post_type_reorder' );
+function custom_jetpack_post_type_reorder( $query ) {
+	if ( is_admin() ) return;
+	if ( 'jetpack-portfolio' == $query->get( 'post_type' ) ) {
+		$query->set( 'orderby', 'menu_order', 'title' );
+		$query->set( 'order', 'ASC' );
+	}
+}
+```
