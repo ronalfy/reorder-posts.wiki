@@ -17,3 +17,5 @@ Examples of each are on the respective pages above.  You are welcome to leave an
 
 We'll be adding code samples as we get user feedback from assistance in forming queries.
 
+* <a href="https://github.com/ronalfy/reorder-posts/wiki/pre_get_posts">Examples: pre_get_posts</a>
+
