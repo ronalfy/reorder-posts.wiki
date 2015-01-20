@@ -32,7 +32,7 @@ function custom_jetpack_post_type_reorder( $query ) {
 
 ## Jetpack Portfolio Module - Sorting All Queries
 
-The following will sort all queries using the jetpack-portfolio post type.
+The following will sort all queries using the jetpack-portfolio post type, including archives.
 
 ```php
 add_action( 'pre_get_posts', 'custom_jetpack_post_type_reorder' );
