@@ -15,3 +15,5 @@ You'll want to make use of <a href="http://codex.wordpress.org/Class_Reference/W
 
 Examples of each are on the respective pages above.  You are welcome to leave an issue if you need help with a query and we'll do our best to get back with you.
 
+We'll be adding code samples as we get user feedback from assistance in forming queries.
+
